@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 testing new featur 1
 testing new feature 2
+=======
+testing new feature-2
+problem or not
+>>>>>>> feature-1
