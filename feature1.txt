@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 testing new feature 1
 testing new feature 2
 testing new feature-3
 testing new feature-4
+=======
+testing new feature-4
+testing new feature-3
+testing new feature-2
+testing new feature-1
+>>>>>>> feature-1
